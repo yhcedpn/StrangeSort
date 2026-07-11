@@ -5,6 +5,8 @@
 ## 示例
 
 ```csharp
+using StrangeSort.ThanosSort;
+
 var values = new[] { 5, 1, 4, 4, 2, 3 };
 var result = ThanosSorter.PruneUntilSorted(
     values,

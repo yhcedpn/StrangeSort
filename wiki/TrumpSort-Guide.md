@@ -5,6 +5,8 @@
 ## 示例
 
 ```csharp
+using StrangeSort.TrumpSort;
+
 var values = new[] { 1, 2, 3, 4, 5 };
 var result = TrumpSorter.ShuffleAndWin(values, new Random(2026));
 ```

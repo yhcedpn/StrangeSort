@@ -5,6 +5,8 @@
 ## 示例
 
 ```csharp
+using StrangeSort.BrezhnevSort;
+
 var values = new[] { 999, -3, 42, 0 };
 var result = BrezhnevSorter.RewriteAsOrdinalSequence(values);
 // result = [1, 2, 3, 4]

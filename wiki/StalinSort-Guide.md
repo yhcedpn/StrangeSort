@@ -5,6 +5,8 @@
 ## 示例
 
 ```csharp
+using StrangeSort.StalinSort;
+
 var values = new[] { 2, 1, 3, 2, 4 };
 var result = StalinSorter.RemoveOutOfOrder(values);
 // result = [2, 3, 4]

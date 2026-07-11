@@ -5,6 +5,8 @@
 ## 示例
 
 ```csharp
+using StrangeSort.EpsteinSort;
+
 var values = new[] { 18, 0, -5, 17, 5, 18, 2, -1 };
 var result = EpsteinSorter.RetainOnlyMinorsAndSort(values);
 // result = [0, 2, 5, 17]
