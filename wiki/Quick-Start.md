@@ -10,7 +10,9 @@
 dotnet add .\MyApp.csproj reference ..\StrangeSort\StrangeSort.csproj
 ```
 
-## 调用算法
+## 调用并运行算法
+
+把下面的代码放入应用项目的 `Program.cs`：
 
 ```csharp
 using StrangeSort.StalinSort;
@@ -20,7 +22,16 @@ var result = StalinSorter.RemoveOutOfOrder(values);
 
 // values 仍为 [2, 1, 3, 2, 4]
 // result 为 [2, 3, 4]
+Console.WriteLine(string.Join(", ", result));
 ```
+
+然后在应用项目目录中执行：
+
+```powershell
+dotnet run --project .\MyApp.csproj
+```
+
+输出为 `2, 3, 4`。
 
 数组重载不会修改输入；`List<T>` 重载则会原地修改列表。不同算法的结果性质并不相同，使用前请阅读对应教程和行为契约。
 
