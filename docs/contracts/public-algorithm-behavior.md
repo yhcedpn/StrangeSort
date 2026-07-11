@@ -26,7 +26,7 @@
 3. `RemovalCountStrategy.FloorHalf` 在奇数长度时删除 `count / 2`；`RemovalCountStrategy.CeilingHalf` 在奇数长度时删除 `(count + 1) / 2`。
 4. 数组重载不修改输入数组。`values.Length <= 1` 或输入本身已排序时返回原数组引用；其余情况下返回新数组。
 5. `List<T>` 重载原地随机删除元素，直到列表有序。
-6. `comparer == null` 时使用 `Comparer<T>.Default`；`random == null` 时使用 `Random.Shared`；默认删除策略为 `FloorHalf`。
+6. `comparer == null` 时使用 `Comparer<T>.Default`；未指定随机源的重载使用 `Random.Shared`；默认删除策略为 `FloorHalf`。
 7. 使用相同输入、比较器、删除策略和显式随机种子时，数组重载可复现，列表重载可复现，且两者结果内容一致。
 8. `values == null` 或显式传入的 `random == null` 时抛 `ArgumentNullException`；非法 `removalStrategy` 抛 `ArgumentOutOfRangeException`；默认比较器不可用且运行时需要比较时抛 `ArgumentException`；比较器和随机源异常原样传播。
 9. 数组重载异常后输入保持不变；`List<T>` 重载异常后可能已部分修改，且不回滚。
@@ -67,7 +67,7 @@
 3. 输出与输入长度一致，元素多重集一致。
 4. 数组重载不修改输入数组，并始终返回结果数组，不返回原数组引用。
 5. `List<T>` 重载原地随机重排。
-6. `random == null` 时使用 `Random.Shared`。
+6. 未指定随机源的重载使用 `Random.Shared`。
 7. 使用相同输入和显式随机种子时，数组重载可复现，列表重载可复现，且两者结果内容一致。
 8. `values == null` 或显式传入的 `random == null` 时抛 `ArgumentNullException`；随机源异常原样传播。
 9. 数组重载异常后输入保持不变；`List<T>` 重载异常后可能已部分修改，且不回滚。
