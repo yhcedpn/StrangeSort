@@ -9,37 +9,30 @@
 * StrangeSort 项目。类型为 C# 类库。启用了 AOT 兼容性检查。包含所有核心代码逻辑。
 * StrangeSortTest 项目。类型为 C# xUnit 测试项目。启用了 AOT 发布。用于对 StrangeSort 项目代码逻辑进行测试。
 
-## 规范文件
-
-规范文件位于 specs/ 目录中，包含必须遵守的开发规范和功能行为契约。
-
-如果你发现各个规范文件之间有冲突，必须告诉用户。如果有对功能行为契约的变更，务必更新规范文件，并提示用户。
-
-## 计划文件
-
-位于 plans/ 目录中，包含所有的开发计划文件。
-
-每个文件内包含一个或多个功能实现步骤，每个步骤必须有清晰的目标。每个步骤尽可能包含较少的变更，不要在一个步骤内进行大型变更。
-计划文件必须足够完善，可以直接指导功能实现。
-
-计划文件内不应该引用其他计划文件。
-当用户要求你把制定好的开发计划写入到文件时，除非用户明确要求你写入到已有的计划文件，否则你必须写入到新计划文件。
-除非用户要求，否则忽略计划文件目录内的计划文件（除了用户提到的文件），将它们视为历史计划。制定新计划时，不必变更旧的计划。
-
 ## README 文件和 wiki 目录
 
 1. `README.md` 写项目介绍，快速开始指导和文档索引。
 2. `wiki/` 写快速开始和算法使用教程。
 
-## 功能实现注意事项
+## 公开行为契约
 
-当用户要求你把某个计划文件落地实现：
-
-只阅读用户指定的计划文件而不阅读别的计划文件。
-在落地实现计划文件前，必须读取所有规范文件并遵守其中的规则。
-在落地实现计划文件时，你可以根据开发计划文件中的步骤，调用 todowrite 工具管理待办事项，将每一步具体的实现工作交给 General 子代理，分步完成任务。
+精确的公开 API 行为、边界条件和异常语义以 `docs/contracts/public-algorithm-behavior.md` 为准。修改公开行为时，必须同步更新该契约、测试以及受影响的 README 或 Wiki 文档；不要将奇异算法静默改造成正常排序算法。
 
 ## GitHub 仓库
 
 该项目已经推送到 GitHub 上的 yhcedpn/StrangeSort 仓库，已经具备必要的操作权限。
+
+## Agent skills
+
+### Issue tracker
+
+Issues and PRDs for this repo live as GitHub issues; use the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the default canonical labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, and `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+This is a single-context repo using root `CONTEXT.md` and `docs/adr/`. See `docs/agents/domain.md`.
 

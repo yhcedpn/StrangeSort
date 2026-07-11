@@ -6,6 +6,6 @@
 
 1. [Wiki 主索引](https://github.com/yhcedpn/StrangeSort/wiki)：文档入口。你可以在这里获取项目的细节内容。
 
-2. [StrangeSort 开发规范](./specs/StrangeSort%20%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83.md)：架构设计要求、变更防漂移规定、各算法行为协议。
+2. [公开算法行为契约](./docs/contracts/public-algorithm-behavior.md)：各算法的公开行为、边界条件和异常语义。
 
-3. [StrangeSortTest 测试规范](./specs/StrangeSortTest%20%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83.md)：边缘条件测试指南与测试约束。
+3. [领域上下文](./CONTEXT.md)：算法术语、设计决策和工程文档索引。
