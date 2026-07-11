@@ -1,10 +1,12 @@
 # ThanosSort Guide
 
-`ThanosSort` 会反复随机删除一半元素，直到剩余结果有序。灭霸在此！
+`ThanosSort` 会反复按移除策略随机删除当前序列长度的下取整或上取整一半元素，直到剩余结果有序。灭霸在此！
 
 ## 示例
 
 ```csharp
+using StrangeSort.ThanosSort;
+
 var values = new[] { 5, 1, 4, 4, 2, 3 };
 var result = ThanosSorter.PruneUntilSorted(
     values,
@@ -21,4 +23,4 @@ var result = ThanosSorter.PruneUntilSorted(
 
 ## 相关规范
 
-[StrangeSort 开发规范](https://github.com/yhcedpn/StrangeSort/blob/main/specs/StrangeSort%20%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83.md)
+[公开算法行为契约](https://github.com/yhcedpn/StrangeSort/blob/main/docs/contracts/public-algorithm-behavior.md)

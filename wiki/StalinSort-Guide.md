@@ -5,6 +5,8 @@
 ## 示例
 
 ```csharp
+using StrangeSort.StalinSort;
+
 var values = new[] { 2, 1, 3, 2, 4 };
 var result = StalinSorter.RemoveOutOfOrder(values);
 // result = [2, 3, 4]
@@ -18,4 +20,4 @@ var result = StalinSorter.RemoveOutOfOrder(values);
 
 ## 相关规范
 
-[StrangeSort 开发规范](https://github.com/yhcedpn/StrangeSort/blob/main/specs/StrangeSort%20%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83.md)
+[公开算法行为契约](https://github.com/yhcedpn/StrangeSort/blob/main/docs/contracts/public-algorithm-behavior.md)
