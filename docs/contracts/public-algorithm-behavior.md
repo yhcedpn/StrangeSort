@@ -21,7 +21,7 @@
 
 公开 API 族：提供 `T[]` 和 `List<T>` 两组 `PruneUntilSorted` 重载，支持默认比较器、显式 `IComparer<T>`、`RemovalCountStrategy` 和 `Random`。
 
-1. 反复检查当前序列是否有序；如果无序，就随机删除当前序列的一半元素；重复直到结果有序。
+1. 反复检查当前序列是否有序；如果无序，就按 `RemovalCountStrategy` 随机删除当前序列长度的下取整或上取整一半元素；重复直到结果有序。
 2. 输出始终是输入的有序子序列，且幸存元素保持原有相对顺序。
 3. `RemovalCountStrategy.FloorHalf` 在奇数长度时删除 `count / 2`；`RemovalCountStrategy.CeilingHalf` 在奇数长度时删除 `(count + 1) / 2`。
 4. 数组重载不修改输入数组。`values.Length <= 1` 或输入本身已排序时返回原数组引用；其余情况下返回新数组。

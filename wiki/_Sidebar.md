@@ -1,4 +1,5 @@
 - [Home](Home)
+- [快速开始](Quick-Start)
 - [StalinSort Guide](StalinSort-Guide)
 - [ThanosSort Guide](ThanosSort-Guide)
 - [EpsteinSort Guide](EpsteinSort-Guide)

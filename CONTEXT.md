@@ -18,7 +18,7 @@
 ## 算法词汇
 
 - **StalinSort / `RemoveOutOfOrder`**：从左到右保留不小于最后保留值的元素，得到有序子序列。
-- **ThanosSort / `PruneUntilSorted`**：反复随机删除当前序列的一半元素，直至有序。
+- **ThanosSort / `PruneUntilSorted`**：反复按移除策略随机删除当前序列长度的下取整或上取整一半元素，直至有序。
 - **EpsteinSort / `RetainOnlyMinorsAndSort`**：保留 `[0, 18)` 内的数值后排序。
 - **BrezhnevSort / `RewriteAsOrdinalSequence`**：忽略输入值，只按长度改写或生成 `1..n`。
 - **TrumpSort / `ShuffleAndWin`**：执行一次 Fisher-Yates 随机重排，不保证有序。
